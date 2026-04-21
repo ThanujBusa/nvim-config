@@ -1,0 +1,7 @@
+.DS_Store
+undo/
+swap/
+backup/
+shada/
+# Optional: keep lazy-lock.json if you want your friends to have the exact same versions as you
+# lazy-lock.json 
